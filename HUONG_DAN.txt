@@ -1,0 +1,21 @@
+﻿Phần mềm thi Python qua mạng LAN
+Chuẩn bị trên máy giảng viên (Windows)
+1. Giải nén toàn bộ thư mục vào ổ đĩa máy giảng viên (không chạy trực tiếp trong ZIP).
+2. Cài Python 3.10 trở lên, Docker Desktop với backend Linux/WSL2. Mở Docker Desktop và chờ khởi động.
+3. Bấm đúp CAI_BO_CHAM.bat. Lần đầu phải có Internet để tải image Python; sau đó chấm offline. Đảm bảo thông báo thành công.
+4. Bấm đúp KHOI_DONG.bat. Cho phép Python qua Windows Firewall chỉ mạng riêng (Private) nếu được hỏi. Không tắt cửa sổ dòng lệnh trong khi thi.
+5. Trình duyệt máy giảng viên tự mở http://127.0.0.1:8080/teacher. Chép địa chỉ LAN hiển thị gửi sinh viên. Máy sinh viên nối cùng mạng LAN, không cần cài Docker hay Python để dùng giao diện; nếu muốn viết code bên ngoài thì cài Python/trình soạn thảo riêng.
+   
+Sinh viên
+Nhập họ tên, MSSV, chọn một trong PY01–PY04; đồng hồ 120 phút bắt đầu khi nhấn xác nhận. Đề không đổi sau khi bắt đầu. Dán code vào bai1.py và bai2.py, có thể dán JSON kèm theo. Nút kiểm tra chạy kiểm thử và trả điểm dự kiến; tối thiểu 20 giây giữa các lượt kiểm thử. Nút nộp khóa bài. Khi hết giờ, máy chủ khóa và chấm bản đã lưu gần nhất, kể cả tab đã đóng. Tự lưu mỗi 2 giây khi có thay đổi và giữ nháp trên trình duyệt khi mất mạng; không đóng tab khi còn nội dung chưa lưu. Không xóa dữ liệu trình duyệt hoặc dùng máy khác giữa giờ thi. MSSV mỗi người một lượt thi. 
+
+Giảng viên
+Chỉ truy cập trang quản lý trên máy giảng viên bằng localhost/127.0.0.1. Danh sách cập nhật 4 giây một lần. Mở chi tiết để đọc toàn bộ bài, xem điểm từng tiêu chí theo bảng đáp án và lưu điểm xác nhận. Mục xuất CSV mở bằng Excel, mục tải bài làm ZIP chứa mã nguồn, JSON do SV nộp và kết quả. Bài nộp được lưu vào data/exam.sqlite3 ngay trên máy chủ; sao lưu cả thư mục data khi tắt máy chủ. Dùng thư mục bản sao mới (không mang data cũ) cho ca thi tiếp theo. Không sửa hoặc xóa SQLite trong giờ thi.
+
+Chấm tự động
+Bộ đề và 39 mục tiêu chí bám theo 4 đề/đáp án Word cung cấp, 4 điểm Câu 1 và 6 điểm Câu 2. Kiểm thử hành vi Python, cấu trúc lớp, JSON, dữ liệu lỗi và kịch bản menu. Các mục trình diễn/menu có thể cần giảng viên đối chiếu do cách viết, dấu câu và hướng tương tác khác nhau. Điểm tự động là đề xuất, không thay thế việc duyệt điểm chính thức. JSON do sinh viên dán được lưu phục vụ rà soát, không cấp điểm riêng.
+
+Bảo mật, giới hạn
+Mã sinh viên chỉ chạy trong container Docker tách riêng, không chạy trực tiếp trên máy giảng viên, không gắn ổ đĩa, không có mạng, hạn chế bộ nhớ/CPU/quyền/thời gian. Docker và hệ điều hành phải cập nhật; chỉ dùng mạng phòng thi tin cậy, không mở port ra Internet (HTTP nội bộ không mã hóa). Đăng ký MSSV dựa vào danh sách giám thị, không có xác thực danh tính nâng cao, không chống gian lận tuyệt đối. Nếu Docker không hoạt động, phần mềm vẫn nhận và giữ bài nhưng điểm hiện lỗi; khởi động Docker rồi bấm chấm lại. Không tắt máy chủ lúc thi. Nếu mất mạng ngay trước hạn, máy chủ chỉ nhận bản đã lưu trước hạn. Kiểm thử trước với vài máy, kiểm tra địa chỉ LAN/firewall, kiểm tra điểm và cơ chế tự nộp.
+
+Lưu ý kiểm thử bàn giao: logic máy chủ và bộ chấm đã được kiểm tra bằng bài mẫu đúng cho cả 4 mã (10/10), bài trắng (0 điểm), thao tác lưu, hết giờ, xuất CSV/ZIP. Môi trường tạo sản phẩm không có Docker và Chromium hoạt động nên cần chạy thử trên máy Windows thực tế trước kỳ thi.

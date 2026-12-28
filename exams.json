@@ -1,0 +1,1810 @@
+{
+  "PY01": {
+    "title": "NhanVien · Quản lý thiết bị",
+    "blocks": [
+      {
+        "question": 0,
+        "text": "Yêu cầu chung: Tạo thư mục MSSV_HoTen; lưu mỗi bài thành một tệp Python theo tên quy định. Sử dụng đúng tên hàm, tên lớp và trả về kết quả theo yêu cầu."
+      },
+      {
+        "question": 1,
+        "text": "Câu 1. Lập trình hướng đối tượng (4,0 điểm)"
+      },
+      {
+        "question": 1,
+        "text": "Lưu chương trình vào tệp bai1.py."
+      },
+      {
+        "question": 1,
+        "text": "Một trường đại học cần xây dựng chương trình tính thu nhập của nhân viên và giảng viên. Sử dụng kiến thức lập trình hướng đối tượng để thực hiện các yêu cầu sau:"
+      },
+      {
+        "question": 1,
+        "text": "a) Xây dựng lớp NhanVien (1,0 điểm). Lớp gồm ba thuộc tính:"
+      },
+      {
+        "question": 1,
+        "text": "- ma: Mã nhân viên."
+      },
+      {
+        "question": 1,
+        "text": "- ten: Họ và tên nhân viên."
+      },
+      {
+        "question": 1,
+        "text": "- luong_co_ban: Lương cơ bản."
+      },
+      {
+        "question": 1,
+        "text": "Xây dựng phương thức khởi tạo __init__() nhận đầy đủ ba thuộc tính và phương thức thu_nhap() trả về lương cơ bản."
+      },
+      {
+        "question": 1,
+        "text": "b) Kiểm tra dữ liệu và hiển thị thông tin (1,0 điểm)."
+      },
+      {
+        "question": 1,
+        "text": "- Mã và họ tên không được để trống sau khi loại bỏ khoảng trắng ở đầu và cuối."
+      },
+      {
+        "question": 1,
+        "text": "- Lương cơ bản phải là số lớn hơn hoặc bằng 0."
+      },
+      {
+        "question": 1,
+        "text": "- Nếu dữ liệu không hợp lệ, phát sinh ngoại lệ ValueError."
+      },
+      {
+        "question": 1,
+        "text": "- Xây dựng phương thức __str__() trả về thông tin theo định dạng \"ma - ten\"."
+      },
+      {
+        "question": 1,
+        "text": "c) Xây dựng lớp GiangVien kế thừa lớp NhanVien (1,5 điểm). Bổ sung hai thuộc tính:"
+      },
+      {
+        "question": 1,
+        "text": "- so_tiet: Số tiết giảng dạy, là số nguyên không âm."
+      },
+      {
+        "question": 1,
+        "text": "- don_gia: Đơn giá một tiết giảng dạy, là số không âm."
+      },
+      {
+        "question": 1,
+        "text": "Sử dụng super().__init__() để khởi tạo các thuộc tính của lớp cha. Nếu dữ liệu bổ sung không hợp lệ, phát sinh ValueError."
+      },
+      {
+        "question": 1,
+        "text": "Ghi đè phương thức thu_nhap() để tính và trả về thu nhập theo công thức:"
+      },
+      {
+        "question": 1,
+        "text": "Thu nhập = Lương cơ bản + Số tiết × Đơn giá."
+      },
+      {
+        "question": 1,
+        "text": "d) Khởi tạo đối tượng và hiển thị kết quả (0,5 điểm). Cho bảng dữ liệu sau:"
+      },
+      {
+        "question": 1,
+        "table": [
+          [
+            "Mã",
+            "Họ và tên",
+            "Lương cơ bản (đ)",
+            "Số tiết",
+            "Đơn giá (đ)"
+          ],
+          [
+            "NV01",
+            "Nguyễn Văn An",
+            "7.000.000",
+            "–",
+            "–"
+          ],
+          [
+            "GV01",
+            "Trần Văn Bình",
+            "8.000.000",
+            "20",
+            "150.000"
+          ]
+        ]
+      },
+      {
+        "question": 1,
+        "text": "Khởi tạo hai đối tượng tương ứng và hiển thị thông tin, thu nhập của từng đối tượng."
+      },
+      {
+        "question": 1,
+        "text": "Kết quả mong đợi:"
+      },
+      {
+        "question": 1,
+        "text": "NV01 - Nguyễn Văn An: 7000000 đồng"
+      },
+      {
+        "question": 1,
+        "text": "GV01 - Trần Văn Bình: 11000000 đồng"
+      },
+      {
+        "question": 2,
+        "text": "Câu 2. Xây dựng chương trình quản lý thiết bị (6,0 điểm)"
+      },
+      {
+        "question": 2,
+        "text": "Lưu chương trình vào tệp bai2.py. Một phòng máy tính cần quản lý thiết bị gồm mã thiết bị, tên thiết bị và số lượng. Dữ liệu mẫu:"
+      },
+      {
+        "question": 2,
+        "table": [
+          [
+            "Mã thiết bị",
+            "Tên thiết bị",
+            "Số lượng"
+          ],
+          [
+            "TB01",
+            "Máy tính",
+            "40"
+          ],
+          [
+            "TB02",
+            "Máy chiếu",
+            "2"
+          ],
+          [
+            "TB03",
+            "Bàn phím",
+            "45"
+          ]
+        ]
+      },
+      {
+        "question": 2,
+        "text": "Danh sách thiết bị được lưu dưới dạng danh sách các từ điển, ví dụ:"
+      },
+      {
+        "question": 2,
+        "text": "ds = [\n    {\"ma\": \"TB01\", \"ten\": \"Máy tính\", \"so_luong\": 40},\n    {\"ma\": \"TB02\", \"ten\": \"Máy chiếu\", \"so_luong\": 2},\n    {\"ma\": \"TB03\", \"ten\": \"Bàn phím\", \"so_luong\": 45}\n]"
+      },
+      {
+        "question": 2,
+        "text": "a) Thêm thiết bị (1,0 điểm). Viết hàm them_tb(ds, ma, ten, so_luong) để thêm thiết bị vào danh sách. Mã và tên không được rỗng, mã không được trùng, số lượng là số nguyên không âm. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "b) Tìm kiếm và cập nhật thiết bị (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "– tim_tb(ds, ma): Tìm thiết bị theo mã; trả về từ điển thông tin thiết bị nếu tìm thấy, ngược lại trả về None."
+      },
+      {
+        "question": 2,
+        "text": "– cap_nhat_tb(ds, ma, so_luong): Cập nhật số lượng theo mã. Số lượng mới là số nguyên không âm. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "c) Xóa thiết bị và tính tổng số lượng (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "– xoa_tb(ds, ma): Xóa thiết bị theo mã. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "– tong_so_luong(ds): Tính và trả về tổng số lượng thiết bị. Ví dụ, dữ liệu mẫu có tổng số lượng là 87."
+      },
+      {
+        "question": 2,
+        "text": "Các thao tác thất bại không được làm thay đổi danh sách."
+      },
+      {
+        "question": 2,
+        "text": "d) Đọc và lưu dữ liệu JSON (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "– luu_json(ds, duong_dan): Lưu danh sách thiết bị vào tệp JSON sử dụng UTF-8."
+      },
+      {
+        "question": 2,
+        "text": "– doc_json(duong_dan): Đọc và trả về danh sách thiết bị. Nếu tệp chưa tồn tại, trả về []; nếu JSON sai định dạng, phát sinh ValueError."
+      },
+      {
+        "question": 2,
+        "text": "e) Xây dựng menu chương trình (1,5 điểm). Chương trình đọc dữ liệu từ tệp thietbi.json khi khởi động và hiển thị menu:"
+      },
+      {
+        "question": 2,
+        "text": "1. Thêm thiết bị                         2. Hiển thị danh sách\n3. Tìm kiếm thiết bị                   4. Cập nhật số lượng\n5. Xóa thiết bị                            6. Tính tổng số lượng\n0. Lưu dữ liệu và thoát"
+      },
+      {
+        "question": 2,
+        "text": "Thực hiện chức năng theo lựa chọn. Khi chọn 0, lưu danh sách vào thietbi.json và kết thúc chương trình."
+      },
+      {
+        "question": 2,
+        "text": "f) Xử lý lỗi nhập liệu (0,5 điểm). Thông báo khi nhập lựa chọn không hợp lệ, nhập sai số lượng hoặc không tìm thấy thiết bị. Cho phép người dùng tiếp tục thao tác, không làm chương trình kết thúc đột ngột."
+      },
+      {
+        "question": 2,
+        "text": "Yêu cầu nộp bài: Nộp thư mục MSSV_HoTen gồm bai1.py, bai2.py và thietbi.json. Sử dụng dữ liệu mẫu để kiểm tra chương trình."
+      }
+    ],
+    "rubric": [
+      {
+        "id": "1.a.1",
+        "label": "Khai báo đúng lớp NhanVien.",
+        "points": 0.25
+      },
+      {
+        "id": "1.a.2",
+        "label": "Xây dựng phương thức khởi tạo __init__() nhận và khởi tạo đầy đủ ba thuộc tính: ma, ten, luong_co_ban.",
+        "points": 0.5
+      },
+      {
+        "id": "1.a.3",
+        "label": "Xây dựng phương thức thu_nhap() trả về lương cơ bản.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.1",
+        "label": "Loại bỏ khoảng trắng ở đầu và cuối; kiểm tra mã và họ tên không được để trống.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.2",
+        "label": "Kiểm tra lương cơ bản là số lớn hơn hoặc bằng 0.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.3",
+        "label": "Phát sinh ngoại lệ ValueError khi dữ liệu không hợp lệ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.4",
+        "label": "Xây dựng phương thức __str__() trả về thông tin đúng định dạng “ma - ten”.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.1",
+        "label": "Khai báo lớp GiangVien kế thừa lớp NhanVien.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.2",
+        "label": "Sử dụng super().__init__() để khởi tạo các thuộc tính của lớp cha.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.3",
+        "label": "Khởi tạo và kiểm tra thuộc tính so_tiet là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.4",
+        "label": "Khởi tạo và kiểm tra thuộc tính don_gia là số không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.5",
+        "label": "Phát sinh ngoại lệ ValueError khi dữ liệu bổ sung không hợp lệ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.6",
+        "label": "Ghi đè phương thức thu_nhap() và trả về kết quả đúng theo công thức: Thu nhập = Lương cơ bản + Số tiết × Đơn giá.",
+        "points": 0.25
+      },
+      {
+        "id": "1.d.1",
+        "label": "Khởi tạo đúng hai đối tượng nhân viên và giảng viên theo dữ liệu đề bài.",
+        "points": 0.25
+      },
+      {
+        "id": "1.d.2",
+        "label": "Hiển thị đúng kết quả: NV01 - Nguyễn Văn An: 7000000 đồng; GV01 - Trần Văn Bình: 11000000 đồng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.1",
+        "label": "Xây dựng hàm them_tb(ds, ma, ten, so_luong); kiểm tra mã và tên thiết bị không được rỗng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.2",
+        "label": "Kiểm tra mã thiết bị không được trùng với mã đã tồn tại trong danh sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.3",
+        "label": "Kiểm tra số lượng là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.4",
+        "label": "Thêm đúng thiết bị vào danh sách; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.1",
+        "label": "Xây dựng hàm tim_tb(ds, ma) thực hiện tìm kiếm thiết bị theo mã.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.2",
+        "label": "Trả về từ điển thông tin thiết bị nếu tìm thấy, ngược lại trả về None.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.3",
+        "label": "Xây dựng hàm cap_nhat_tb(ds, ma, so_luong); kiểm tra mã thiết bị tồn tại và số lượng mới là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.4",
+        "label": "Cập nhật đúng số lượng thiết bị; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.1",
+        "label": "Xây dựng hàm xoa_tb(ds, ma) và xác định đúng thiết bị cần xóa theo mã.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.2",
+        "label": "Xóa đúng thiết bị; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.3",
+        "label": "Xây dựng hàm tong_so_luong(ds) tính tổng số lượng của tất cả thiết bị trong danh sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.4",
+        "label": "Trả về đúng kết quả tổng số lượng thiết bị. Với dữ liệu mẫu: 40 + 2 + 45 = 87.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.1",
+        "label": "Xây dựng hàm luu_json(ds, duong_dan) lưu đúng danh sách thiết bị vào tệp JSON sử dụng UTF-8.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.2",
+        "label": "Xây dựng hàm doc_json(duong_dan) đọc và trả về đúng danh sách thiết bị từ tệp JSON.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.3",
+        "label": "Xử lý trường hợp tệp chưa tồn tại, trả về danh sách rỗng [].",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.4",
+        "label": "Xử lý trường hợp JSON sai định dạng, phát sinh ngoại lệ ValueError.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.1",
+        "label": "Đọc dữ liệu từ tệp thietbi.json khi khởi động chương trình.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.2",
+        "label": "Hiển thị đầy đủ menu theo đề bài và sử dụng vòng lặp để người dùng thực hiện nhiều thao tác liên tiếp.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.3",
+        "label": "Thực hiện đúng chức năng thêm thiết bị và hiển thị danh sách thiết bị.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.4",
+        "label": "Thực hiện đúng chức năng tìm kiếm thiết bị và cập nhật số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.5",
+        "label": "Thực hiện đúng chức năng xóa thiết bị và tính tổng số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.6",
+        "label": "Khi người dùng chọn 0, lưu danh sách vào tệp thietbi.json và kết thúc chương trình.",
+        "points": 0.25
+      },
+      {
+        "id": "2.f.1",
+        "label": "Kiểm tra và thông báo khi người dùng nhập lựa chọn không hợp lệ hoặc nhập sai số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.f.2",
+        "label": "Thông báo khi không tìm thấy thiết bị; cho phép người dùng tiếp tục thao tác, không làm chương trình kết thúc đột ngột.",
+        "points": 0.25
+      }
+    ],
+    "config": [
+      "NhanVien",
+      "GiangVien",
+      "luong_co_ban",
+      "thu_nhap",
+      "so_tiet",
+      "don_gia",
+      "tb",
+      "thietbi.json",
+      "Thiết bị",
+      [
+        "NV01",
+        "Nguyễn Văn An",
+        7000000
+      ],
+      [
+        "GV01",
+        "Trần Văn Bình",
+        8000000,
+        20,
+        150000
+      ],
+      [
+        [
+          "TB01",
+          "Máy tính",
+          40
+        ],
+        [
+          "TB02",
+          "Máy chiếu",
+          2
+        ],
+        [
+          "TB03",
+          "Bàn phím",
+          45
+        ]
+      ]
+    ]
+  },
+  "PY02": {
+    "title": "SanPham · Quản lý sách",
+    "blocks": [
+      {
+        "question": 0,
+        "text": "Yêu cầu chung: Tạo thư mục MSSV_HoTen; lưu mỗi bài thành một tệp Python theo tên quy định. Sử dụng đúng tên hàm, tên lớp và trả về kết quả theo yêu cầu."
+      },
+      {
+        "question": 1,
+        "text": "Câu 1. Lập trình hướng đối tượng (4,0 điểm)"
+      },
+      {
+        "question": 1,
+        "text": "Lưu chương trình vào tệp bai1.py."
+      },
+      {
+        "question": 1,
+        "text": "Một cửa hàng cần xây dựng chương trình tính giá thanh toán của sản phẩm và sản phẩm giao hàng. Sử dụng kiến thức lập trình hướng đối tượng để thực hiện các yêu cầu sau:"
+      },
+      {
+        "question": 1,
+        "text": "a) Xây dựng lớp SanPham (1,0 điểm). Lớp gồm ba thuộc tính:"
+      },
+      {
+        "question": 1,
+        "text": "- ma: Mã sản phẩm.\n- ten: Tên sản phẩm.\n- gia_co_ban: Giá cơ bản."
+      },
+      {
+        "question": 1,
+        "text": "Xây dựng phương thức khởi tạo __init__() nhận đầy đủ ba thuộc tính và phương thức thanh_tien() trả về giá cơ bản."
+      },
+      {
+        "question": 1,
+        "text": "b) Kiểm tra dữ liệu và hiển thị thông tin (1,0 điểm)."
+      },
+      {
+        "question": 1,
+        "text": "- Mã và tên không được để trống sau khi loại bỏ khoảng trắng ở đầu và cuối.\n- Giá cơ bản phải là số lớn hơn hoặc bằng 0.\n- Nếu dữ liệu không hợp lệ, phát sinh ngoại lệ ValueError.\n- Xây dựng phương thức __str__() trả về thông tin theo định dạng \"ma - ten\"."
+      },
+      {
+        "question": 1,
+        "text": "c) Xây dựng lớp SanPhamGiaoHang kế thừa lớp SanPham (1,5 điểm). Bổ sung hai thuộc tính:"
+      },
+      {
+        "question": 1,
+        "text": "- so_kien: Số kiện gửi hàng, là số nguyên không âm.\n- phi_moi_kien: Phí vận chuyển mỗi kiện, là số không âm."
+      },
+      {
+        "question": 1,
+        "text": "Sử dụng super().__init__() để khởi tạo các thuộc tính của lớp cha. Nếu dữ liệu bổ sung không hợp lệ, phát sinh ValueError."
+      },
+      {
+        "question": 1,
+        "text": "Ghi đè phương thức thanh_tien() để tính và trả về thành tiền theo công thức:"
+      },
+      {
+        "question": 1,
+        "text": "Thành tiền = Giá cơ bản + Số kiện × Phí mỗi kiện."
+      },
+      {
+        "question": 1,
+        "text": "d) Khởi tạo đối tượng và hiển thị kết quả (0,5 điểm). Cho bảng dữ liệu sau:"
+      },
+      {
+        "question": 1,
+        "table": [
+          [
+            "Mã",
+            "Tên",
+            "Giá cơ bản (đ)",
+            "Số kiện",
+            "Phí mỗi kiện (đ)"
+          ],
+          [
+            "SP01",
+            "Bàn học",
+            "800.000",
+            "–",
+            "–"
+          ],
+          [
+            "SP02",
+            "Ghế văn phòng",
+            "1.200.000",
+            "3",
+            "50.000"
+          ]
+        ]
+      },
+      {
+        "question": 1,
+        "text": "Khởi tạo hai đối tượng tương ứng và hiển thị thông tin, thành tiền của từng đối tượng."
+      },
+      {
+        "question": 1,
+        "text": "Kết quả mong đợi:"
+      },
+      {
+        "question": 1,
+        "text": "SP01 - Bàn học: 800000 đồng\nSP02 - Ghế văn phòng: 1350000 đồng"
+      },
+      {
+        "question": 2,
+        "text": "Câu 2. Xây dựng chương trình quản lý sách (6,0 điểm)"
+      },
+      {
+        "question": 2,
+        "text": "Lưu chương trình vào tệp bai2.py. Một thư viện cần quản lý sách gồm mã, tên và số lượng. Dữ liệu mẫu:"
+      },
+      {
+        "question": 2,
+        "table": [
+          [
+            "Mã sách",
+            "Tên sách",
+            "Số lượng"
+          ],
+          [
+            "S01",
+            "Tin học cơ bản",
+            "25"
+          ],
+          [
+            "S02",
+            "Lập trình Python",
+            "30"
+          ],
+          [
+            "S03",
+            "Toán đại cương",
+            "15"
+          ]
+        ]
+      },
+      {
+        "question": 2,
+        "text": "Danh sách sách được lưu dưới dạng danh sách các từ điển, ví dụ:"
+      },
+      {
+        "question": 2,
+        "text": "ds = [\n    {\"ma\": \"S01\", \"ten\": \"Tin học cơ bản\", \"so_luong\": 25},\n    {\"ma\": \"S02\", \"ten\": \"Lập trình Python\", \"so_luong\": 30},\n    {\"ma\": \"S03\", \"ten\": \"Toán đại cương\", \"so_luong\": 15}\n]"
+      },
+      {
+        "question": 2,
+        "text": "a) Thêm sách (1,0 điểm). Viết hàm them_sach(ds, ma, ten, so_luong) để thêm sách vào danh sách. Mã và tên không được rỗng, mã không được trùng, số lượng là số nguyên không âm. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "b) Tìm kiếm và cập nhật sách (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- tim_sach(ds, ma): Tìm sách theo mã; trả về từ điển thông tin sách nếu tìm thấy, ngược lại trả về None."
+      },
+      {
+        "question": 2,
+        "text": "- cap_nhat_sach(ds, ma, so_luong): Cập nhật số lượng theo mã. Số lượng mới là số nguyên không âm. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "c) Xóa sách và tính tổng số lượng (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- xoa_sach(ds, ma): Xóa sách theo mã. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "- tong_so_luong(ds): Tính và trả về tổng số lượng sách. Ví dụ, dữ liệu mẫu có tổng số lượng là 70."
+      },
+      {
+        "question": 2,
+        "text": "Các thao tác thất bại không được làm thay đổi danh sách."
+      },
+      {
+        "question": 2,
+        "text": "d) Đọc và lưu dữ liệu JSON (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- luu_json(ds, duong_dan): Lưu danh sách sách vào tệp JSON sử dụng UTF-8."
+      },
+      {
+        "question": 2,
+        "text": "- doc_json(duong_dan): Đọc và trả về danh sách sách. Nếu tệp chưa tồn tại, trả về []; nếu JSON sai định dạng, phát sinh ValueError."
+      },
+      {
+        "question": 2,
+        "text": "e) Xây dựng menu chương trình (1,5 điểm). Chương trình đọc dữ liệu từ tệp sach.json khi khởi động và hiển thị menu:"
+      },
+      {
+        "question": 2,
+        "text": "1. Thêm sách                         2. Hiển thị danh sách\n3. Tìm kiếm sách                   4. Cập nhật số lượng\n5. Xóa sách                            6. Tính tổng số lượng\n0. Lưu dữ liệu và thoát"
+      },
+      {
+        "question": 2,
+        "text": "Thực hiện chức năng theo lựa chọn. Khi chọn 0, lưu danh sách vào sach.json và kết thúc chương trình."
+      },
+      {
+        "question": 2,
+        "text": "f) Xử lý lỗi nhập liệu (0,5 điểm). Thông báo khi nhập lựa chọn không hợp lệ, nhập sai số lượng hoặc không tìm thấy sách. Cho phép người dùng tiếp tục thao tác, không làm chương trình kết thúc đột ngột."
+      },
+      {
+        "question": 2,
+        "text": "Yêu cầu nộp bài: Nộp thư mục MSSV_HoTen gồm bai1.py, bai2.py và sach.json. Sử dụng dữ liệu mẫu để kiểm tra chương trình."
+      }
+    ],
+    "rubric": [
+      {
+        "id": "1.a.1",
+        "label": "Khai báo đúng lớp SanPham.",
+        "points": 0.25
+      },
+      {
+        "id": "1.a.2",
+        "label": "Xây dựng phương thức khởi tạo __init__() nhận và khởi tạo đầy đủ ba thuộc tính: ma, ten, gia_co_ban.",
+        "points": 0.5
+      },
+      {
+        "id": "1.a.3",
+        "label": "Xây dựng phương thức thanh_tien() trả về giá cơ bản.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.1",
+        "label": "Loại bỏ khoảng trắng ở đầu và cuối; kiểm tra mã và tên không được để trống.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.2",
+        "label": "Kiểm tra giá cơ bản là số lớn hơn hoặc bằng 0.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.3",
+        "label": "Phát sinh ngoại lệ ValueError khi dữ liệu không hợp lệ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.4",
+        "label": "Xây dựng phương thức __str__() trả về thông tin đúng định dạng “ma - ten”.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.1",
+        "label": "Khai báo lớp SanPhamGiaoHang kế thừa lớp SanPham.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.2",
+        "label": "Sử dụng super().__init__() để khởi tạo các thuộc tính của lớp cha.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.3",
+        "label": "Khởi tạo và kiểm tra thuộc tính so_kien là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.4",
+        "label": "Khởi tạo và kiểm tra thuộc tính phi_moi_kien là số không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.5",
+        "label": "Phát sinh ngoại lệ ValueError khi dữ liệu bổ sung không hợp lệ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.6",
+        "label": "Ghi đè phương thức thanh_tien() và trả về kết quả đúng theo công thức: Thành tiền = Giá cơ bản + Số kiện × Phí mỗi kiện.",
+        "points": 0.25
+      },
+      {
+        "id": "1.d.1",
+        "label": "Khởi tạo đúng hai đối tượng sản phẩm và sản phẩm giao hàng theo dữ liệu đề bài.",
+        "points": 0.25
+      },
+      {
+        "id": "1.d.2",
+        "label": "Hiển thị đúng kết quả: SP01 - Bàn học: 800000 đồng; SP02 - Ghế văn phòng: 1350000 đồng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.1",
+        "label": "Xây dựng hàm them_sach(ds, ma, ten, so_luong); kiểm tra mã và tên sách không được rỗng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.2",
+        "label": "Kiểm tra mã sách không được trùng với mã đã tồn tại trong danh sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.3",
+        "label": "Kiểm tra số lượng là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.4",
+        "label": "Thêm đúng sách vào danh sách; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.1",
+        "label": "Xây dựng hàm tim_sach(ds, ma) thực hiện tìm kiếm sách theo mã.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.2",
+        "label": "Trả về từ điển thông tin sách nếu tìm thấy, ngược lại trả về None.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.3",
+        "label": "Xây dựng hàm cap_nhat_sach(ds, ma, so_luong); kiểm tra mã sách tồn tại và số lượng mới là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.4",
+        "label": "Cập nhật đúng số lượng sách; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.1",
+        "label": "Xây dựng hàm xoa_sach(ds, ma) và xác định đúng sách cần xóa theo mã.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.2",
+        "label": "Xóa đúng sách; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.3",
+        "label": "Xây dựng hàm tong_so_luong(ds) tính tổng số lượng của tất cả sách trong danh sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.4",
+        "label": "Trả về đúng kết quả tổng số lượng sách. Với dữ liệu mẫu: 25 + 30 + 15 = 70.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.1",
+        "label": "Xây dựng hàm luu_json(ds, duong_dan) lưu đúng danh sách sách vào tệp JSON sử dụng UTF-8.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.2",
+        "label": "Xây dựng hàm doc_json(duong_dan) đọc và trả về đúng danh sách sách từ tệp JSON.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.3",
+        "label": "Xử lý trường hợp tệp chưa tồn tại, trả về danh sách rỗng [].",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.4",
+        "label": "Xử lý trường hợp JSON sai định dạng, phát sinh ngoại lệ ValueError.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.1",
+        "label": "Đọc dữ liệu từ tệp sach.json khi khởi động chương trình.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.2",
+        "label": "Hiển thị đầy đủ menu theo đề bài và sử dụng vòng lặp để người dùng thực hiện nhiều thao tác liên tiếp.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.3",
+        "label": "Thực hiện đúng chức năng thêm sách và hiển thị danh sách sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.4",
+        "label": "Thực hiện đúng chức năng tìm kiếm sách và cập nhật số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.5",
+        "label": "Thực hiện đúng chức năng xóa sách và tính tổng số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.6",
+        "label": "Khi người dùng chọn 0, lưu danh sách vào tệp sach.json và kết thúc chương trình.",
+        "points": 0.25
+      },
+      {
+        "id": "2.f.1",
+        "label": "Kiểm tra và thông báo khi người dùng nhập lựa chọn không hợp lệ hoặc nhập sai số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.f.2",
+        "label": "Thông báo khi không tìm thấy sách; cho phép người dùng tiếp tục thao tác, không làm chương trình kết thúc đột ngột.",
+        "points": 0.25
+      }
+    ],
+    "config": [
+      "SanPham",
+      "SanPhamGiaoHang",
+      "gia_co_ban",
+      "thanh_tien",
+      "so_kien",
+      "phi_moi_kien",
+      "sach",
+      "sach.json",
+      "Sách",
+      [
+        "SP01",
+        "Bàn học",
+        800000
+      ],
+      [
+        "SP02",
+        "Ghế văn phòng",
+        1200000,
+        3,
+        50000
+      ],
+      [
+        [
+          "S01",
+          "Tin học cơ bản",
+          25
+        ],
+        [
+          "S02",
+          "Lập trình Python",
+          30
+        ],
+        [
+          "S03",
+          "Toán đại cương",
+          15
+        ]
+      ]
+    ]
+  },
+  "PY03": {
+    "title": "KhoaHoc · Quản lý hàng hóa",
+    "blocks": [
+      {
+        "question": 0,
+        "text": "Yêu cầu chung: Sinh viên tạo thư mục MSSV_HoTen, lưu mỗi câu thành một tệp Python riêng theo tên quy định. Sử dụng đúng tên lớp, tên hàm và giá trị trả về theo đề bài."
+      },
+      {
+        "question": 1,
+        "text": "Câu 1. Lập trình hướng đối tượng (4,0 điểm)"
+      },
+      {
+        "question": 1,
+        "text": "Lưu chương trình vào tệp bai1.py."
+      },
+      {
+        "question": 1,
+        "text": "Một trung tâm đào tạo cần xây dựng chương trình tính tổng học phí của khóa học và khóa học có thêm buổi thực hành. Sử dụng kiến thức lập trình hướng đối tượng để thực hiện các yêu cầu sau:"
+      },
+      {
+        "question": 1,
+        "text": "a) Xây dựng lớp KhoaHoc (1,0 điểm). Lớp gồm ba thuộc tính:"
+      },
+      {
+        "question": 1,
+        "text": "- ma: Mã khóa học.\n- ten: Tên khóa học.\n- hoc_phi_co_ban: Học phí cơ bản."
+      },
+      {
+        "question": 1,
+        "text": "Xây dựng phương thức khởi tạo __init__() nhận đầy đủ ba thuộc tính và phương thức tinh_hoc_phi() trả về học phí cơ bản."
+      },
+      {
+        "question": 1,
+        "text": "b) Kiểm tra dữ liệu và hiển thị thông tin (1,0 điểm)."
+      },
+      {
+        "question": 1,
+        "text": "- Mã và tên không được để trống sau khi loại bỏ khoảng trắng ở đầu và cuối.\n- Học phí cơ bản phải là số lớn hơn hoặc bằng 0.\n- Nếu dữ liệu không hợp lệ, phát sinh ngoại lệ ValueError.\n- Xây dựng phương thức __str__() trả về thông tin theo định dạng \"ma - ten\"."
+      },
+      {
+        "question": 1,
+        "text": "c) Xây dựng lớp KhoaHocThucHanh kế thừa lớp KhoaHoc (1,5 điểm). Bổ sung hai thuộc tính:"
+      },
+      {
+        "question": 1,
+        "text": "- so_buoi: Số buổi thực hành bổ sung, là số nguyên không âm.\n- phi_moi_buoi: Phí cho mỗi buổi thực hành bổ sung, là số không âm."
+      },
+      {
+        "question": 1,
+        "text": "Sử dụng super().__init__() để khởi tạo các thuộc tính của lớp cha. Nếu dữ liệu bổ sung không hợp lệ, phát sinh ValueError."
+      },
+      {
+        "question": 1,
+        "text": "Ghi đè phương thức tinh_hoc_phi() để tính và trả về tổng học phí theo công thức:"
+      },
+      {
+        "question": 1,
+        "text": "Tổng học phí = Học phí cơ bản + Số buổi × Phí mỗi buổi."
+      },
+      {
+        "question": 1,
+        "text": "d) Khởi tạo đối tượng và hiển thị kết quả (0,5 điểm). Cho bảng dữ liệu sau:"
+      },
+      {
+        "question": 1,
+        "table": [
+          [
+            "Mã",
+            "Tên",
+            "Học phí cơ bản (đ)",
+            "Số buổi",
+            "Phí mỗi buổi (đ)"
+          ],
+          [
+            "KH01",
+            "Tin học văn phòng",
+            "600.000",
+            "–",
+            "–"
+          ],
+          [
+            "KH02",
+            "Python cơ bản",
+            "900.000",
+            "4",
+            "75.000"
+          ]
+        ]
+      },
+      {
+        "question": 1,
+        "text": "Khởi tạo hai đối tượng tương ứng và hiển thị thông tin, tổng học phí của từng đối tượng."
+      },
+      {
+        "question": 1,
+        "text": "Kết quả mong đợi:"
+      },
+      {
+        "question": 1,
+        "text": "KH01 - Tin học văn phòng: 600000 đồng\nKH02 - Python cơ bản: 1200000 đồng"
+      },
+      {
+        "question": 2,
+        "text": "Câu 2. Xây dựng chương trình quản lý hàng hóa (6,0 điểm)"
+      },
+      {
+        "question": 2,
+        "text": "Lưu chương trình vào tệp bai2.py. Một cửa hàng cần quản lý hàng hóa gồm mã, tên và số lượng. Dữ liệu mẫu:"
+      },
+      {
+        "question": 2,
+        "table": [
+          [
+            "Mã hàng hóa",
+            "Tên hàng hóa",
+            "Số lượng"
+          ],
+          [
+            "HH01",
+            "Vở học sinh",
+            "50"
+          ],
+          [
+            "HH02",
+            "Bút bi",
+            "80"
+          ],
+          [
+            "HH03",
+            "Thước kẻ",
+            "20"
+          ]
+        ]
+      },
+      {
+        "question": 2,
+        "text": "Danh sách hàng hóa được lưu dưới dạng danh sách các từ điển, ví dụ:"
+      },
+      {
+        "question": 2,
+        "text": "ds = [\n    {\"ma\": \"HH01\", \"ten\": \"Vở học sinh\", \"so_luong\": 50},\n    {\"ma\": \"HH02\", \"ten\": \"Bút bi\", \"so_luong\": 80},\n    {\"ma\": \"HH03\", \"ten\": \"Thước kẻ\", \"so_luong\": 20}\n]"
+      },
+      {
+        "question": 2,
+        "text": "a) Thêm hàng hóa (1,0 điểm). Viết hàm them_hh(ds, ma, ten, so_luong) để thêm hàng hóa vào danh sách. Mã và tên không được rỗng, mã không được trùng, số lượng là số nguyên không âm. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "b) Tìm kiếm và cập nhật hàng hóa (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- tim_hh(ds, ma): Tìm hàng hóa theo mã; trả về từ điển thông tin hàng hóa nếu tìm thấy, ngược lại trả về None."
+      },
+      {
+        "question": 2,
+        "text": "- cap_nhat_hh(ds, ma, so_luong): Cập nhật số lượng theo mã. Số lượng mới là số nguyên không âm. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "c) Xóa hàng hóa và tính tổng số lượng (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- xoa_hh(ds, ma): Xóa hàng hóa theo mã. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "- tong_so_luong(ds): Tính và trả về tổng số lượng hàng hóa. Ví dụ, dữ liệu mẫu có tổng số lượng là 150."
+      },
+      {
+        "question": 2,
+        "text": "Các thao tác thất bại không được làm thay đổi danh sách."
+      },
+      {
+        "question": 2,
+        "text": "d) Đọc và lưu dữ liệu JSON (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- luu_json(ds, duong_dan): Lưu danh sách hàng hóa vào tệp JSON sử dụng UTF-8."
+      },
+      {
+        "question": 2,
+        "text": "- doc_json(duong_dan): Đọc và trả về danh sách hàng hóa. Nếu tệp chưa tồn tại, trả về []; nếu JSON sai định dạng, phát sinh ValueError."
+      },
+      {
+        "question": 2,
+        "text": "e) Xây dựng menu chương trình (1,5 điểm). Chương trình đọc dữ liệu từ tệp hanghoa.json khi khởi động và hiển thị menu:"
+      },
+      {
+        "question": 2,
+        "text": "1. Thêm hàng hóa                         2. Hiển thị danh sách\n3. Tìm kiếm hàng hóa                   4. Cập nhật số lượng\n5. Xóa hàng hóa                            6. Tính tổng số lượng\n0. Lưu dữ liệu và thoát"
+      },
+      {
+        "question": 2,
+        "text": "Thực hiện chức năng theo lựa chọn. Khi chọn 0, lưu danh sách vào hanghoa.json và kết thúc chương trình."
+      },
+      {
+        "question": 2,
+        "text": "f) Xử lý lỗi nhập liệu (0,5 điểm). Thông báo khi nhập lựa chọn không hợp lệ, nhập sai số lượng hoặc không tìm thấy hàng hóa. Cho phép người dùng tiếp tục thao tác, không làm chương trình kết thúc đột ngột."
+      },
+      {
+        "question": 2,
+        "text": "Yêu cầu nộp bài: Nộp thư mục MSSV_HoTen gồm bai1.py, bai2.py và hanghoa.json. Sử dụng dữ liệu mẫu để kiểm tra chương trình."
+      }
+    ],
+    "rubric": [
+      {
+        "id": "1.a.1",
+        "label": "Khai báo đúng lớp KhoaHoc.",
+        "points": 0.25
+      },
+      {
+        "id": "1.a.2",
+        "label": "Xây dựng phương thức khởi tạo __init__() nhận và khởi tạo đầy đủ ba thuộc tính: ma, ten, hoc_phi_co_ban.",
+        "points": 0.5
+      },
+      {
+        "id": "1.a.3",
+        "label": "Xây dựng phương thức tinh_hoc_phi() trả về học phí cơ bản.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.1",
+        "label": "Loại bỏ khoảng trắng ở đầu và cuối; kiểm tra mã và tên không được để trống.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.2",
+        "label": "Kiểm tra học phí cơ bản là số lớn hơn hoặc bằng 0.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.3",
+        "label": "Phát sinh ngoại lệ ValueError khi dữ liệu không hợp lệ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.4",
+        "label": "Xây dựng phương thức __str__() trả về thông tin đúng định dạng “ma - ten”.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.1",
+        "label": "Khai báo lớp KhoaHocThucHanh kế thừa lớp KhoaHoc.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.2",
+        "label": "Sử dụng super().__init__() để khởi tạo các thuộc tính của lớp cha.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.3",
+        "label": "Khởi tạo và kiểm tra thuộc tính so_buoi là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.4",
+        "label": "Khởi tạo và kiểm tra thuộc tính phi_moi_buoi là số không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.5",
+        "label": "Phát sinh ngoại lệ ValueError khi dữ liệu bổ sung không hợp lệ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.6",
+        "label": "Ghi đè phương thức tinh_hoc_phi() và trả về kết quả đúng theo công thức: Tổng học phí = Học phí cơ bản + Số buổi × Phí mỗi buổi.",
+        "points": 0.25
+      },
+      {
+        "id": "1.d.1",
+        "label": "Khởi tạo đúng hai đối tượng khóa học và khóa học có thêm buổi thực hành theo dữ liệu đề bài.",
+        "points": 0.25
+      },
+      {
+        "id": "1.d.2",
+        "label": "Hiển thị đúng kết quả: KH01 - Tin học văn phòng: 600000 đồng; KH02 - Python cơ bản: 1200000 đồng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.1",
+        "label": "Xây dựng hàm them_hh(ds, ma, ten, so_luong); kiểm tra mã và tên hàng hóa không được rỗng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.2",
+        "label": "Kiểm tra mã hàng hóa không được trùng với mã đã tồn tại trong danh sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.3",
+        "label": "Kiểm tra số lượng là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.4",
+        "label": "Thêm đúng hàng hóa vào danh sách; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.1",
+        "label": "Xây dựng hàm tim_hh(ds, ma) thực hiện tìm kiếm hàng hóa theo mã.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.2",
+        "label": "Trả về từ điển thông tin hàng hóa nếu tìm thấy, ngược lại trả về None.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.3",
+        "label": "Xây dựng hàm cap_nhat_hh(ds, ma, so_luong); kiểm tra mã hàng hóa tồn tại và số lượng mới là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.4",
+        "label": "Cập nhật đúng số lượng hàng hóa; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.1",
+        "label": "Xây dựng hàm xoa_hh(ds, ma) và xác định đúng hàng hóa cần xóa theo mã.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.2",
+        "label": "Xóa đúng hàng hóa; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.3",
+        "label": "Xây dựng hàm tong_so_luong(ds) tính tổng số lượng của tất cả hàng hóa trong danh sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.4",
+        "label": "Trả về đúng kết quả tổng số lượng hàng hóa. Với dữ liệu mẫu: 50 + 80 + 20 = 150.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.1",
+        "label": "Xây dựng hàm luu_json(ds, duong_dan) lưu đúng danh sách hàng hóa vào tệp JSON sử dụng UTF-8.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.2",
+        "label": "Xây dựng hàm doc_json(duong_dan) đọc và trả về đúng danh sách hàng hóa từ tệp JSON.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.3",
+        "label": "Xử lý trường hợp tệp chưa tồn tại, trả về danh sách rỗng [].",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.4",
+        "label": "Xử lý trường hợp JSON sai định dạng, phát sinh ngoại lệ ValueError.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.1",
+        "label": "Đọc dữ liệu từ tệp hanghoa.json khi khởi động chương trình.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.2",
+        "label": "Hiển thị đầy đủ menu theo đề bài và sử dụng vòng lặp để người dùng thực hiện nhiều thao tác liên tiếp.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.3",
+        "label": "Thực hiện đúng chức năng thêm hàng hóa và hiển thị danh sách hàng hóa.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.4",
+        "label": "Thực hiện đúng chức năng tìm kiếm hàng hóa và cập nhật số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.5",
+        "label": "Thực hiện đúng chức năng xóa hàng hóa và tính tổng số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.6",
+        "label": "Khi người dùng chọn 0, lưu danh sách vào tệp hanghoa.json và kết thúc chương trình.",
+        "points": 0.25
+      },
+      {
+        "id": "2.f.1",
+        "label": "Kiểm tra và thông báo khi người dùng nhập lựa chọn không hợp lệ hoặc nhập sai số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.f.2",
+        "label": "Thông báo khi không tìm thấy hàng hóa; cho phép người dùng tiếp tục thao tác, không làm chương trình kết thúc đột ngột.",
+        "points": 0.25
+      }
+    ],
+    "config": [
+      "KhoaHoc",
+      "KhoaHocThucHanh",
+      "hoc_phi_co_ban",
+      "tinh_hoc_phi",
+      "so_buoi",
+      "phi_moi_buoi",
+      "hh",
+      "hanghoa.json",
+      "Hàng hóa",
+      [
+        "KH01",
+        "Tin học văn phòng",
+        600000
+      ],
+      [
+        "KH02",
+        "Python cơ bản",
+        900000,
+        4,
+        75000
+      ],
+      [
+        [
+          "HH01",
+          "Vở học sinh",
+          50
+        ],
+        [
+          "HH02",
+          "Bút bi",
+          80
+        ],
+        [
+          "HH03",
+          "Thước kẻ",
+          20
+        ]
+      ]
+    ]
+  },
+  "PY04": {
+    "title": "Phong · Quản lý vật tư",
+    "blocks": [
+      {
+        "question": 0,
+        "text": "Yêu cầu chung: Sinh viên tạo thư mục MSSV_HoTen, lưu mỗi câu thành một tệp Python riêng theo tên quy định. Sử dụng đúng tên lớp, tên hàm và giá trị trả về theo đề bài."
+      },
+      {
+        "question": 1,
+        "text": "Câu 1. Lập trình hướng đối tượng (4,0 điểm)"
+      },
+      {
+        "question": 1,
+        "text": "Lưu chương trình vào tệp bai1.py."
+      },
+      {
+        "question": 1,
+        "text": "Một cơ sở lưu trú cần xây dựng chương trình tính tiền phòng lưu trú và phòng có sử dụng thêm dịch vụ. Sử dụng kiến thức lập trình hướng đối tượng để thực hiện các yêu cầu sau:"
+      },
+      {
+        "question": 1,
+        "text": "a) Xây dựng lớp Phong (1,0 điểm). Lớp gồm ba thuộc tính:"
+      },
+      {
+        "question": 1,
+        "text": "- ma: Mã phòng lưu trú.\n- ten: Tên phòng lưu trú.\n- gia_phong: Giá phòng cơ bản."
+      },
+      {
+        "question": 1,
+        "text": "Xây dựng phương thức khởi tạo __init__() nhận đầy đủ ba thuộc tính và phương thức tinh_tien() trả về giá phòng cơ bản."
+      },
+      {
+        "question": 1,
+        "text": "b) Kiểm tra dữ liệu và hiển thị thông tin (1,0 điểm)."
+      },
+      {
+        "question": 1,
+        "text": "- Mã và tên không được để trống sau khi loại bỏ khoảng trắng ở đầu và cuối.\n- Giá phòng cơ bản phải là số lớn hơn hoặc bằng 0.\n- Nếu dữ liệu không hợp lệ, phát sinh ngoại lệ ValueError.\n- Xây dựng phương thức __str__() trả về thông tin theo định dạng \"ma - ten\"."
+      },
+      {
+        "question": 1,
+        "text": "c) Xây dựng lớp PhongDichVu kế thừa lớp Phong (1,5 điểm). Bổ sung hai thuộc tính:"
+      },
+      {
+        "question": 1,
+        "text": "- so_dich_vu: Số lượt sử dụng dịch vụ, là số nguyên không âm.\n- don_gia_dich_vu: Đơn giá một lượt dịch vụ, là số không âm."
+      },
+      {
+        "question": 1,
+        "text": "Sử dụng super().__init__() để khởi tạo các thuộc tính của lớp cha. Nếu dữ liệu bổ sung không hợp lệ, phát sinh ValueError."
+      },
+      {
+        "question": 1,
+        "text": "Ghi đè phương thức tinh_tien() để tính và trả về tiền phòng theo công thức:"
+      },
+      {
+        "question": 1,
+        "text": "Tiền phòng = Giá phòng cơ bản + Số dịch vụ × Đơn giá dịch vụ."
+      },
+      {
+        "question": 1,
+        "text": "d) Khởi tạo đối tượng và hiển thị kết quả (0,5 điểm). Cho bảng dữ liệu sau:"
+      },
+      {
+        "question": 1,
+        "table": [
+          [
+            "Mã",
+            "Tên",
+            "Giá phòng cơ bản (đ)",
+            "Số dịch vụ",
+            "Đơn giá dịch vụ (đ)"
+          ],
+          [
+            "P01",
+            "Phòng đơn",
+            "350.000",
+            "–",
+            "–"
+          ],
+          [
+            "P02",
+            "Phòng đôi",
+            "500.000",
+            "3",
+            "40.000"
+          ]
+        ]
+      },
+      {
+        "question": 1,
+        "text": "Khởi tạo hai đối tượng tương ứng và hiển thị thông tin, tiền phòng của từng đối tượng."
+      },
+      {
+        "question": 1,
+        "text": "Kết quả mong đợi:"
+      },
+      {
+        "question": 1,
+        "text": "P01 - Phòng đơn: 350000 đồng\nP02 - Phòng đôi: 620000 đồng"
+      },
+      {
+        "question": 2,
+        "text": "Câu 2. Xây dựng chương trình quản lý vật tư (6,0 điểm)"
+      },
+      {
+        "question": 2,
+        "text": "Lưu chương trình vào tệp bai2.py. Một kho vật tư cần quản lý vật tư gồm mã, tên và số lượng. Dữ liệu mẫu:"
+      },
+      {
+        "question": 2,
+        "table": [
+          [
+            "Mã vật tư",
+            "Tên vật tư",
+            "Số lượng"
+          ],
+          [
+            "VT01",
+            "Bóng đèn",
+            "35"
+          ],
+          [
+            "VT02",
+            "Ổ cắm",
+            "20"
+          ],
+          [
+            "VT03",
+            "Dây điện cuộn",
+            "15"
+          ]
+        ]
+      },
+      {
+        "question": 2,
+        "text": "Danh sách vật tư được lưu dưới dạng danh sách các từ điển, ví dụ:"
+      },
+      {
+        "question": 2,
+        "text": "ds = [\n    {\"ma\": \"VT01\", \"ten\": \"Bóng đèn\", \"so_luong\": 35},\n    {\"ma\": \"VT02\", \"ten\": \"Ổ cắm\", \"so_luong\": 20},\n    {\"ma\": \"VT03\", \"ten\": \"Dây điện cuộn\", \"so_luong\": 15}\n]"
+      },
+      {
+        "question": 2,
+        "text": "a) Thêm vật tư (1,0 điểm). Viết hàm them_vt(ds, ma, ten, so_luong) để thêm vật tư vào danh sách. Mã và tên không được rỗng, mã không được trùng, số lượng là số nguyên không âm. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "b) Tìm kiếm và cập nhật vật tư (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- tim_vt(ds, ma): Tìm vật tư theo mã; trả về từ điển thông tin vật tư nếu tìm thấy, ngược lại trả về None."
+      },
+      {
+        "question": 2,
+        "text": "- cap_nhat_vt(ds, ma, so_luong): Cập nhật số lượng theo mã. Số lượng mới là số nguyên không âm. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "c) Xóa vật tư và tính tổng số lượng (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- xoa_vt(ds, ma): Xóa vật tư theo mã. Thành công trả về True, thất bại trả về False."
+      },
+      {
+        "question": 2,
+        "text": "- tong_so_luong(ds): Tính và trả về tổng số lượng vật tư. Ví dụ, dữ liệu mẫu có tổng số lượng là 70."
+      },
+      {
+        "question": 2,
+        "text": "Các thao tác thất bại không được làm thay đổi danh sách."
+      },
+      {
+        "question": 2,
+        "text": "d) Đọc và lưu dữ liệu JSON (1,0 điểm)."
+      },
+      {
+        "question": 2,
+        "text": "- luu_json(ds, duong_dan): Lưu danh sách vật tư vào tệp JSON sử dụng UTF-8."
+      },
+      {
+        "question": 2,
+        "text": "- doc_json(duong_dan): Đọc và trả về danh sách vật tư. Nếu tệp chưa tồn tại, trả về []; nếu JSON sai định dạng, phát sinh ValueError."
+      },
+      {
+        "question": 2,
+        "text": "e) Xây dựng menu chương trình (1,5 điểm). Chương trình đọc dữ liệu từ tệp vattu.json khi khởi động và hiển thị menu:"
+      },
+      {
+        "question": 2,
+        "text": "1. Thêm vật tư                         2. Hiển thị danh sách\n3. Tìm kiếm vật tư                   4. Cập nhật số lượng\n5. Xóa vật tư                            6. Tính tổng số lượng\n0. Lưu dữ liệu và thoát"
+      },
+      {
+        "question": 2,
+        "text": "Thực hiện chức năng theo lựa chọn. Khi chọn 0, lưu danh sách vào vattu.json và kết thúc chương trình."
+      },
+      {
+        "question": 2,
+        "text": "f) Xử lý lỗi nhập liệu (0,5 điểm). Thông báo khi nhập lựa chọn không hợp lệ, nhập sai số lượng hoặc không tìm thấy vật tư. Cho phép người dùng tiếp tục thao tác, không làm chương trình kết thúc đột ngột."
+      },
+      {
+        "question": 2,
+        "text": "Yêu cầu nộp bài: Nộp thư mục MSSV_HoTen gồm bai1.py, bai2.py và vattu.json. Sử dụng dữ liệu mẫu để kiểm tra chương trình."
+      }
+    ],
+    "rubric": [
+      {
+        "id": "1.a.1",
+        "label": "Khai báo đúng lớp Phong.",
+        "points": 0.25
+      },
+      {
+        "id": "1.a.2",
+        "label": "Xây dựng phương thức khởi tạo __init__() nhận và khởi tạo đầy đủ ba thuộc tính: ma, ten, gia_phong.",
+        "points": 0.5
+      },
+      {
+        "id": "1.a.3",
+        "label": "Xây dựng phương thức tinh_tien() trả về giá phòng cơ bản.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.1",
+        "label": "Loại bỏ khoảng trắng ở đầu và cuối; kiểm tra mã và tên không được để trống.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.2",
+        "label": "Kiểm tra giá phòng cơ bản là số lớn hơn hoặc bằng 0.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.3",
+        "label": "Phát sinh ngoại lệ ValueError khi dữ liệu không hợp lệ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.b.4",
+        "label": "Xây dựng phương thức __str__() trả về thông tin đúng định dạng “ma - ten”.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.1",
+        "label": "Khai báo lớp PhongDichVu kế thừa lớp Phong.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.2",
+        "label": "Sử dụng super().__init__() để khởi tạo các thuộc tính của lớp cha.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.3",
+        "label": "Khởi tạo và kiểm tra thuộc tính so_dich_vu là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.4",
+        "label": "Khởi tạo và kiểm tra thuộc tính don_gia_dich_vu là số không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.5",
+        "label": "Phát sinh ngoại lệ ValueError khi dữ liệu bổ sung không hợp lệ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.c.6",
+        "label": "Ghi đè phương thức tinh_tien() và trả về kết quả đúng theo công thức: Tiền phòng = Giá phòng cơ bản + Số dịch vụ × Đơn giá dịch vụ.",
+        "points": 0.25
+      },
+      {
+        "id": "1.d.1",
+        "label": "Khởi tạo đúng hai đối tượng phòng lưu trú và phòng có sử dụng thêm dịch vụ theo dữ liệu đề bài.",
+        "points": 0.25
+      },
+      {
+        "id": "1.d.2",
+        "label": "Hiển thị đúng kết quả: P01 - Phòng đơn: 350000 đồng; P02 - Phòng đôi: 620000 đồng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.1",
+        "label": "Xây dựng hàm them_vt(ds, ma, ten, so_luong); kiểm tra mã và tên vật tư không được rỗng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.2",
+        "label": "Kiểm tra mã vật tư không được trùng với mã đã tồn tại trong danh sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.3",
+        "label": "Kiểm tra số lượng là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "2.a.4",
+        "label": "Thêm đúng vật tư vào danh sách; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.1",
+        "label": "Xây dựng hàm tim_vt(ds, ma) thực hiện tìm kiếm vật tư theo mã.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.2",
+        "label": "Trả về từ điển thông tin vật tư nếu tìm thấy, ngược lại trả về None.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.3",
+        "label": "Xây dựng hàm cap_nhat_vt(ds, ma, so_luong); kiểm tra mã vật tư tồn tại và số lượng mới là số nguyên không âm.",
+        "points": 0.25
+      },
+      {
+        "id": "2.b.4",
+        "label": "Cập nhật đúng số lượng vật tư; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.1",
+        "label": "Xây dựng hàm xoa_vt(ds, ma) và xác định đúng vật tư cần xóa theo mã.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.2",
+        "label": "Xóa đúng vật tư; trả về True khi thành công, False khi thất bại. Không thay đổi danh sách khi thao tác thất bại.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.3",
+        "label": "Xây dựng hàm tong_so_luong(ds) tính tổng số lượng của tất cả vật tư trong danh sách.",
+        "points": 0.25
+      },
+      {
+        "id": "2.c.4",
+        "label": "Trả về đúng kết quả tổng số lượng vật tư. Với dữ liệu mẫu: 35 + 20 + 15 = 70.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.1",
+        "label": "Xây dựng hàm luu_json(ds, duong_dan) lưu đúng danh sách vật tư vào tệp JSON sử dụng UTF-8.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.2",
+        "label": "Xây dựng hàm doc_json(duong_dan) đọc và trả về đúng danh sách vật tư từ tệp JSON.",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.3",
+        "label": "Xử lý trường hợp tệp chưa tồn tại, trả về danh sách rỗng [].",
+        "points": 0.25
+      },
+      {
+        "id": "2.d.4",
+        "label": "Xử lý trường hợp JSON sai định dạng, phát sinh ngoại lệ ValueError.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.1",
+        "label": "Đọc dữ liệu từ tệp vattu.json khi khởi động chương trình.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.2",
+        "label": "Hiển thị đầy đủ menu theo đề bài và sử dụng vòng lặp để người dùng thực hiện nhiều thao tác liên tiếp.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.3",
+        "label": "Thực hiện đúng chức năng thêm vật tư và hiển thị danh sách vật tư.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.4",
+        "label": "Thực hiện đúng chức năng tìm kiếm vật tư và cập nhật số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.5",
+        "label": "Thực hiện đúng chức năng xóa vật tư và tính tổng số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.e.6",
+        "label": "Khi người dùng chọn 0, lưu danh sách vào tệp vattu.json và kết thúc chương trình.",
+        "points": 0.25
+      },
+      {
+        "id": "2.f.1",
+        "label": "Kiểm tra và thông báo khi người dùng nhập lựa chọn không hợp lệ hoặc nhập sai số lượng.",
+        "points": 0.25
+      },
+      {
+        "id": "2.f.2",
+        "label": "Thông báo khi không tìm thấy vật tư; cho phép người dùng tiếp tục thao tác, không làm chương trình kết thúc đột ngột.",
+        "points": 0.25
+      }
+    ],
+    "config": [
+      "Phong",
+      "PhongDichVu",
+      "gia_phong",
+      "tinh_tien",
+      "so_dich_vu",
+      "don_gia_dich_vu",
+      "vt",
+      "vattu.json",
+      "Vật tư",
+      [
+        "P01",
+        "Phòng đơn",
+        350000
+      ],
+      [
+        "P02",
+        "Phòng đôi",
+        500000,
+        3,
+        40000
+      ],
+      [
+        [
+          "VT01",
+          "Bóng đèn",
+          35
+        ],
+        [
+          "VT02",
+          "Ổ cắm",
+          20
+        ],
+        [
+          "VT03",
+          "Dây điện cuộn",
+          15
+        ]
+      ]
+    ]
+  }
+}
